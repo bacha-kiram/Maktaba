@@ -28,8 +28,8 @@ class BookRepository {
         Book(isbn = "", title = "Design Patterns", nbPages = 0),
         Book(isbn = "", title = "Refactoring", nbPages = 0),
         Book(isbn = "", title = "Head First Design Patterns", nbPages = 0),
-                Book(isbn = "", title = "Clean Code", nbPages = 0),
-    Book(isbn = "", title = "The Pragmatic Programmer", nbPages = 0),
+        Book(isbn = "", title = "Clean Code", nbPages = 0),
+        Book(isbn = "", title = "The Pragmatic Programmer", nbPages = 0),
     Book(isbn = "", title = "Design Patterns", nbPages = 0),
     Book(isbn = "", title = "Refactoring", nbPages = 0),
     Book(isbn = "", title = "Head First Design Patterns", nbPages = 0)
